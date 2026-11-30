@@ -1,0 +1,14 @@
+{
+  "slug": "murres-chow-kunneth-conjectures",
+  "title": "Murre's Chow-Kunneth Conjectures",
+  "category": "Number theory & arithmetic geometry",
+  "summary": "For every smooth projective irreducible complex variety X of dimension d, let CH^j(X)_Q denote cycles modulo rational equivalence, with Betti Q-cohomology. A correspondence pi in CH^d(X x X)_Q acts by pi_*(a)=(p_2)_*(p_1^*(a).pi). Murre's full A-D package asserts: (A) there exists a Chow-Kunneth decomposition, namely mutually orthogonal composition-idempotents pi_0,...,pi_(2d) in CH^d(X x X)_Q summing to the diagonal and inducing projection onto H^i(X,Q) for pi_i; (B) for EVERY such decomposition and 0<=j<=d, pi_i acts as zero on CH^j when i<j or i>2j; (C) for EVERY such decomposition define F^r CH^j as the intersection of ker(pi_i)_* for max(0,2j-r+1)<=i<=2j, r>=0, with empty intersection F^0=CH^j; these filtrations are equal for ALL decompositions satisfying A; (D) for EVERY such decomposition, F^1 CH^j equals ker(CH^j(X)_Q -> H^(2j)(X,Q)). Under A and B, F^(j+1)=0. No multiplicative or self-dual decomposition, explicit construction algorithm, functorial-extra requirement, or arbitrary-base-field enlargement is included.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/",
+  "join_url": "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/join.txt"
+}
