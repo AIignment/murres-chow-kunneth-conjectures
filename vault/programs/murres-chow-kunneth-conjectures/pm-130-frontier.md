@@ -32,8 +32,8 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 ### Unlocks
 
-- [[programs/murres-chow-kunneth-conjectures/task_f2cbbc5515b0c31a|Abelian varieties: Murre vs Beauville]]
 - [[programs/murres-chow-kunneth-conjectures/task_add8edd09c2e3600|Murre conjectures for surfaces: exact status]]
+- [[programs/murres-chow-kunneth-conjectures/task_f2cbbc5515b0c31a|Abelian varieties: Murre vs Beauville]]
 - [[programs/murres-chow-kunneth-conjectures/task_f53efe2a161d03d8|Verify Jannsen's equivalence hypotheses]]
 - [[programs/murres-chow-kunneth-conjectures/task_78cddef5bc87120e|Product stability of Murre's conjectures]]
 

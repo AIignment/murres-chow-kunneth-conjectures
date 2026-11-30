@@ -32,9 +32,9 @@ For every smooth projective irreducible complex variety X of dimension d, let CH
 - [[programs/murres-chow-kunneth-conjectures/task_aca44dd0f6f788b6|Lean: div f has locally finite support]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_e65b45ca9a1ede46|Schema statement of Murre A-D]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_570cf4c9af41c6c6|Lean: principal cycles and Chow groups]] `verified` · w10
-- [[programs/murres-chow-kunneth-conjectures/task_f2cbbc5515b0c31a|Abelian varieties: Murre vs Beauville]] `open` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_b759764598f12c4f|Inventory: intersection theory gaps]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_add8edd09c2e3600|Murre conjectures for surfaces: exact status]] `verified` · w10
+- [[programs/murres-chow-kunneth-conjectures/task_f2cbbc5515b0c31a|Abelian varieties: Murre vs Beauville]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_f53efe2a161d03d8|Verify Jannsen's equivalence hypotheses]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_78cddef5bc87120e|Product stability of Murre's conjectures]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_635bfb759f9f8502|Bridge: actH from Kunneth and cycle class]] `verified` · w10

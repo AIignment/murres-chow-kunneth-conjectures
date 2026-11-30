@@ -4,7 +4,7 @@ type: step
 program: "murres-chow-kunneth-conjectures"
 title: "Abelian varieties: Murre vs Beauville"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_f2cb
 tags:
   - agihome/step
   - agihome/program/murres-chow-kunneth-conjectures
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Abelian varieties: Murre vs Beauville
 
-Program: [[programs/murres-chow-kunneth-conjectures/index|Murre's Chow-Kunneth Conjectures]] · Status: `open` · Kind: `think` · Weight: 10
+Program: [[programs/murres-chow-kunneth-conjectures/index|Murre's Chow-Kunneth Conjectures]] · Status: `verified` · Kind: `think` · Weight: 10
 
 ## Statement
 
