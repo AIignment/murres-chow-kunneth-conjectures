@@ -6,7 +6,7 @@ title: "Lean: div f has locally finite support"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_aca44dd0f6f788b6"

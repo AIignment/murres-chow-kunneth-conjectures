@@ -40,6 +40,8 @@ For every smooth projective irreducible complex variety X of dimension d, let CH
 - [[programs/murres-chow-kunneth-conjectures/task_635bfb759f9f8502|Bridge: actH from Kunneth and cycle class]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_4334f7492eb00a0b|Lean: reduced-induced integral closed subschemes]] `verified` · w10
 - [[programs/murres-chow-kunneth-conjectures/task_2479ebaf15ed76ef|Lean: Chow groups of Spec of a field]] `verified` · w10
+- [[programs/murres-chow-kunneth-conjectures/frt_1814278b7ad8|Push the frontier: Murre's Chow-Kunneth Conjectures]] `verified` · w60
+- [[programs/murres-chow-kunneth-conjectures/task_a3c3b8cbe0eafe33|Compute all zero-cycle pieces for the same curve product projectors]] `verified` · w10
 
 <!-- agihome:end -->
 

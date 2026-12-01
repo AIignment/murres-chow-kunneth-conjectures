@@ -6,7 +6,7 @@ title: "Formalize Murre's Chow-Kunneth Conjectures in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 14
+downstream: 16
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-pm-130-formalize"

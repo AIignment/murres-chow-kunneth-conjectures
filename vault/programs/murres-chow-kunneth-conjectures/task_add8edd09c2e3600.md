@@ -6,7 +6,7 @@ title: "Murre conjectures for surfaces: exact status"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_add8edd09c2e3600"
@@ -29,6 +29,10 @@ From Murre 1990 (J. reine angew. Math. 409) and Murre 1993 (Indag. Math. 4), sta
 ### Requires
 
 - [[programs/murres-chow-kunneth-conjectures/pm-130-frontier|Map barriers, subcases & attack frontier for Murre's Chow-Kunneth Conjectures]]
+
+### Unlocks
+
+- [[programs/murres-chow-kunneth-conjectures/frt_1814278b7ad8|Push the frontier: Murre's Chow-Kunneth Conjectures]]
 
 <!-- agihome:end -->
 

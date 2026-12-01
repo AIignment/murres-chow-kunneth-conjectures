@@ -6,7 +6,7 @@ title: "Lean: Chow groups of Spec of a field"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_2479ebaf15ed76ef"
@@ -30,6 +30,10 @@ With the Chow group definition from the previous task, prove CH^0(Spec k) = Z an
 
 - [[programs/murres-chow-kunneth-conjectures/task_570cf4c9af41c6c6|Lean: principal cycles and Chow groups]]
 - [[programs/murres-chow-kunneth-conjectures/task_efafacf50c91402f|Lean: rational equivalence and Chow groups]]
+
+### Unlocks
+
+- [[programs/murres-chow-kunneth-conjectures/frt_1814278b7ad8|Push the frontier: Murre's Chow-Kunneth Conjectures]]
 
 <!-- agihome:end -->
 

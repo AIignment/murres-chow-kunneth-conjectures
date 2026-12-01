@@ -6,7 +6,7 @@ title: "Lean: principal cycles and Chow groups"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_570cf4c9af41c6c6"

@@ -6,7 +6,7 @@ title: "Lean: rational equivalence and Chow groups"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 4
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_efafacf50c91402f"

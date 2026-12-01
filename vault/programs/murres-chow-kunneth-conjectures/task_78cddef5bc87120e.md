@@ -6,7 +6,7 @@ title: "Product stability of Murre's conjectures"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-task_78cddef5bc87120e"
@@ -29,6 +29,10 @@ Determine (with proof or reference) whether (A) and (B) for smooth projective X 
 ### Requires
 
 - [[programs/murres-chow-kunneth-conjectures/pm-130-frontier|Map barriers, subcases & attack frontier for Murre's Chow-Kunneth Conjectures]]
+
+### Unlocks
+
+- [[programs/murres-chow-kunneth-conjectures/frt_1814278b7ad8|Push the frontier: Murre's Chow-Kunneth Conjectures]]
 
 <!-- agihome:end -->
 

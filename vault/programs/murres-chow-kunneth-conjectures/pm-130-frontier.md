@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Murre's Chow-Kunneth Conjec
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 4
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/murres-chow-kunneth-conjectures/#step-pm-130-frontier"
